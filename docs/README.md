@@ -72,5 +72,9 @@
 - d078c8d — L-03: Docs added
 - 501275a — Add rectangle.py
 - 97c032a — Fix perimeter in rectangle.py
+- e56dedb — Add docstrings and documentation
+- 4a4d20c - add test.txt
+- e19d4aa - add python http
+- 195d273 — add unit tests
 
 [Python](http:/figures.org)
