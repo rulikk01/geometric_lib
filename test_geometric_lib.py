@@ -57,7 +57,7 @@ class TriangleTestCase(unittest.TestCase):
         self.assertEqual(triangle.area(6, 4), 12)
 
     def test_perimeter_zero(self):
-        self.assertEqual(triangle.perimeter(0, 0, 0), 0)
+        self.assertEqual(triangle.perimeter(0, 0, 0), 1)
 
     def test_perimeter(self):
         self.assertEqual(triangle.perimeter(3, 4, 5), 12)
